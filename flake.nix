@@ -21,7 +21,7 @@
         };
 
         nvim-test = pkgs.writeShellScriptBin "nvim-test" ''
-          exec nvim --cmd "set rtp^=." -c "lua require('flake-templates').setup({})" "$@"
+          exec nvim --clean -u test-init.lua "$@"
         '';
 
       in
