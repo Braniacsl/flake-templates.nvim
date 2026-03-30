@@ -1,0 +1,10 @@
+.test-data/
+.direnv/
+
+.claude/
+
+.envrc
+
+*.md
+
+!README.md
